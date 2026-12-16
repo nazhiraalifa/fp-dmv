@@ -1,0 +1,176 @@
+{
+  "total_emails": 4631,
+  "total_features": 3000,
+  "class_distribution": {
+    "Ham (Non-Spam)": 3170,
+    "Spam": 1461
+  },
+  "avg_word_count": {
+    "Ham (Non-Spam)": 1148.26,
+    "Spam": 1492.41
+  },
+  "top_spam_words": [
+    {
+      "word": "e",
+      "count": 150560
+    },
+    {
+      "word": "t",
+      "count": 109489
+    },
+    {
+      "word": "a",
+      "count": 105082
+    },
+    {
+      "word": "o",
+      "count": 103555
+    },
+    {
+      "word": "i",
+      "count": 100463
+    },
+    {
+      "word": "n",
+      "count": 90596
+    },
+    {
+      "word": "r",
+      "count": 89311
+    },
+    {
+      "word": "s",
+      "count": 83422
+    },
+    {
+      "word": "l",
+      "count": 58640
+    },
+    {
+      "word": "c",
+      "count": 53970
+    },
+    {
+      "word": "d",
+      "count": 47432
+    },
+    {
+      "word": "h",
+      "count": 44570
+    },
+    {
+      "word": "u",
+      "count": 42150
+    },
+    {
+      "word": "m",
+      "count": 38661
+    },
+    {
+      "word": "p",
+      "count": 36740
+    },
+    {
+      "word": "f",
+      "count": 29392
+    },
+    {
+      "word": "g",
+      "count": 27184
+    },
+    {
+      "word": "y",
+      "count": 25837
+    },
+    {
+      "word": "b",
+      "count": 25794
+    },
+    {
+      "word": "in",
+      "count": 22815
+    }
+  ],
+  "top_ham_words": [
+    {
+      "word": "e",
+      "count": 273030
+    },
+    {
+      "word": "t",
+      "count": 192589
+    },
+    {
+      "word": "a",
+      "count": 172318
+    },
+    {
+      "word": "o",
+      "count": 172020
+    },
+    {
+      "word": "n",
+      "count": 149705
+    },
+    {
+      "word": "r",
+      "count": 138219
+    },
+    {
+      "word": "i",
+      "count": 129949
+    },
+    {
+      "word": "s",
+      "count": 125999
+    },
+    {
+      "word": "c",
+      "count": 95441
+    },
+    {
+      "word": "l",
+      "count": 95252
+    },
+    {
+      "word": "h",
+      "count": 88673
+    },
+    {
+      "word": "d",
+      "count": 74438
+    },
+    {
+      "word": "u",
+      "count": 67972
+    },
+    {
+      "word": "m",
+      "count": 66987
+    },
+    {
+      "word": "p",
+      "count": 50367
+    },
+    {
+      "word": "th",
+      "count": 43068
+    },
+    {
+      "word": "f",
+      "count": 42615
+    },
+    {
+      "word": "y",
+      "count": 41204
+    },
+    {
+      "word": "g",
+      "count": 37868
+    },
+    {
+      "word": "b",
+      "count": 36901
+    }
+  ]
+}
